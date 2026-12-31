@@ -8,7 +8,7 @@ This project was completed as part of the NTU CB0494 course. The project uses th
 
 This project was completed in collaboration with:
 
-- Abdul Rafay — NTU CCEB '28- Transferred to MIT in 2026- Now MIT '29
+- Abdul Rafay — NTU CCEB '28
 - Shaun — NTU CCEB '28
 
 ## Project Overview
